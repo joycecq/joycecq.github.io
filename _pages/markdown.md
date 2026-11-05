@@ -37,6 +37,7 @@ Professional Services
   * Youth Editorial Board Member, Journal of Information and Intelligence (JII)
 
 * Conference/Committee Chairs
+  * Session Chair, Globecom 2026
   * Track Chair,  VTC2026-Spring
   * Chair, Wireless Networking Symposium, IWCMC 2026
   * Publication Chair, 14th EAI International Conference on Wireless and Satellite Systems (WiSATS 2024)
@@ -74,14 +75,10 @@ Professional Services
   * Engineering
 
 * Conference Paper Reviewers
-  * IEEE International Conference on Communications (ICC'26), Glasgow, UK, May 2026
-  * IEEE Vehicular Technology Conference (VTC'26 Spring), Nice, France, Jun. 2026 
-  * IEEE Global Communications Conference (GlobeCom'25), Taiwan, China, Dec. 2025
-  * IEEE Vehicular Technology Conference (VTC'25 Fall), Chengdu, China, Oct. 2025 
-  * IEEE International Conference on Communications (ICC'25), Montreal, Canada, Jun. 2025
-  * IEEE/CIC International Conference on Communications in China (ICCC'24), Hangzhou, China, Aug. 2024
-  * IEEE International Conference on Communications (ICC'22), Seoul, South Korea, May 2022
-  * IEEE Global Communications Conference (GlobeCom'21), Madrid, Spain, Dec. 2021
+  * ICC
+  * Globecom
+  * VTC
+  * ICCC
 
 
 <!---
